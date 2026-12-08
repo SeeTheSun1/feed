@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-07 08:26">
+<yml_catalog date="2026-12-08 12:10">
   <shop>
     <name>Аптека Вита</name>
     <company>Сеть аптек Вита</company>
@@ -19,17 +19,6 @@
       <category id="9">Препараты от никотиновой зависимости</category>
     </categories>
     <offers>
-      <offer available="true" id="206986">
-        <url>https://vitaexpress.ru/product/supradin_immuno_vitamin_s_tab__ship___15_bad/</url>
-        <price>718</price>
-        <oldprice>845</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://static.vitaexpress.ru/public/images/webp_large_w/206986.webp</picture>
-        <name>Супрадин Иммуно Витамин С таблетки шипучие, №15</name>
-        <description>Супрадин в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
-        <vendor>Супрадин</vendor>
-      </offer>
       <offer available="true" id="197932">
         <url>https://vitaexpress.ru/product/supradin_tab__shipuch___10/</url>
         <price>739</price>
@@ -38,6 +27,17 @@
         <categoryId>1</categoryId>
         <picture>https://static.vitaexpress.ru/public/images/webp_large_w/197932.webp</picture>
         <name>Супрадин таблетки шипучие, №10</name>
+        <description>Супрадин в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
+        <vendor>Супрадин</vendor>
+      </offer>
+      <offer available="true" id="206986">
+        <url>https://vitaexpress.ru/product/supradin_immuno_vitamin_s_tab__ship___15_bad/</url>
+        <price>718</price>
+        <oldprice>845</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.vitaexpress.ru/public/images/webp_large_w/206986.webp</picture>
+        <name>Супрадин Иммуно Витамин С таблетки шипучие, №15</name>
         <description>Супрадин в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
         <vendor>Супрадин</vendor>
       </offer>
@@ -182,6 +182,17 @@
         <description>Никоретте в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
         <vendor>Никоретте</vendor>
       </offer>
+      <offer available="true" id="202465">
+        <url>https://vitaexpress.ru/product/nikorette_rezinka_zhev__4mg__30_ot_kureniya_svezhaya_myata/</url>
+        <price>999</price>
+        <oldprice>1249</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://static.vitaexpress.ru/public/images/webp_large_w/202465.webp</picture>
+        <name>Никоретте резинка жевательная от курения 4мг, №30</name>
+        <description>Никоретте в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
+        <vendor>Никоретте</vendor>
+      </offer>
       <offer available="true" id="201219">
         <url>https://vitaexpress.ru/product/nikorette_sprey_dmest_prim_1mgdoza_frukt_myatn/</url>
         <price>1686</price>
@@ -201,17 +212,6 @@
         <categoryId>9</categoryId>
         <picture>https://static.vitaexpress.ru/public/images/webp_large_w/200999.webp</picture>
         <name>Никоретте спрей д/местн. прим. 1мг/доза, №2</name>
-        <description>Никоретте в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
-        <vendor>Никоретте</vendor>
-      </offer>
-      <offer available="true" id="202465">
-        <url>https://vitaexpress.ru/product/nikorette_rezinka_zhev__4mg__30_ot_kureniya_svezhaya_myata/</url>
-        <price>999</price>
-        <oldprice>1249</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <picture>https://static.vitaexpress.ru/public/images/webp_large_w/202465.webp</picture>
-        <name>Никоретте резинка жевательная от курения 4мг, №30</name>
         <description>Никоретте в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
         <vendor>Никоретте</vendor>
       </offer>
