@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-08 12:10">
+<yml_catalog date="2026-12-09 11:45">
   <shop>
     <name>Аптека Вита</name>
     <company>Сеть аптек Вита</company>
@@ -19,6 +19,17 @@
       <category id="9">Препараты от никотиновой зависимости</category>
     </categories>
     <offers>
+      <offer available="true" id="206986">
+        <url>https://vitaexpress.ru/product/supradin_immuno_vitamin_s_tab__ship___15_bad/</url>
+        <price>730</price>
+        <oldprice>859</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://static.vitaexpress.ru/public/images/webp_large_w/206986.webp</picture>
+        <name>Супрадин Иммуно Витамин С таблетки шипучие, №15</name>
+        <description>Супрадин в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
+        <vendor>Супрадин</vendor>
+      </offer>
       <offer available="true" id="197932">
         <url>https://vitaexpress.ru/product/supradin_tab__shipuch___10/</url>
         <price>739</price>
@@ -30,21 +41,10 @@
         <description>Супрадин в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
         <vendor>Супрадин</vendor>
       </offer>
-      <offer available="true" id="206986">
-        <url>https://vitaexpress.ru/product/supradin_immuno_vitamin_s_tab__ship___15_bad/</url>
-        <price>718</price>
-        <oldprice>845</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://static.vitaexpress.ru/public/images/webp_large_w/206986.webp</picture>
-        <name>Супрадин Иммуно Витамин С таблетки шипучие, №15</name>
-        <description>Супрадин в интернет-аптеке &quot;Вита&quot;. Выгодные цены. Акции и скидки.</description>
-        <vendor>Супрадин</vendor>
-      </offer>
       <offer available="true" id="197935">
         <url>https://vitaexpress.ru/product/supradin_tab__shipuch___20/</url>
-        <price>1357</price>
-        <oldprice>1597</oldprice>
+        <price>1376</price>
+        <oldprice>1619</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
         <picture>https://static.vitaexpress.ru/public/images/webp_large_w/197935.webp</picture>
@@ -54,8 +54,8 @@
       </offer>
       <offer available="true" id="209508">
         <url>https://vitaexpress.ru/product/supradin_kids_mishki_past__zhev___60_bad/</url>
-        <price>1476</price>
-        <oldprice>1845</oldprice>
+        <price>1487</price>
+        <oldprice>1859</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
         <picture>https://static.vitaexpress.ru/public/images/webp_large_w/209508.webp</picture>
@@ -65,8 +65,8 @@
       </offer>
       <offer available="true" id="209509">
         <url>https://vitaexpress.ru/product/supradin_kids_mishki_past__zhev___30_bad/</url>
-        <price>1103</price>
-        <oldprice>1379</oldprice>
+        <price>1117</price>
+        <oldprice>1397</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
         <picture>https://static.vitaexpress.ru/public/images/webp_large_w/209509.webp</picture>
